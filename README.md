@@ -52,12 +52,10 @@ I am open to academic and industry research collaborations in Artificial Intelli
 
 ## Selected Research Projects
 
-### BlastoMorph
-
+### [BlastoMorph](https://github.com/brunomendes-research/blastomorph-docs)
 Computational approaches for blastocyst morphology analysis and embryo assessment using artificial intelligence and biomedical image processing.
 
-### BlastoSeg Core
-
+### [BlastoSeg Core](https://github.com/brunomendes-research/blastoseg-core-docs)
 Deep learning framework for the segmentation of blastocyst morphological structures, with emphasis on reproducible training and evaluation pipelines.
 
 ### Freezing Vision
