@@ -62,7 +62,7 @@ Deep learning framework for the segmentation of blastocyst morphological structu
 
 Computer vision-based approaches for automated detection and quantification of freezing behavior in experimental animal research.
 
-### Chromosome Classification
+### [ChromosomeAI](https://github.com/brunomendes-research/chromosome-ai-docs)
 
 Application of deep learning and computer vision to chromosome image classification.
 
