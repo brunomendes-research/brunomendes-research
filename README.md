@@ -66,9 +66,9 @@ Computer vision-based approaches for automated detection and quantification of f
 
 Application of deep learning and computer vision to chromosome image classification.
 
-### Cellular Fluorescence Analysis
+### [Cellular Fluorescence Analysis](https://github.com/brunomendes-research/cellular-fluorescence-docs)
 
-Computational tools for cell segmentation, fluorescence intensity quantification, and automated biological image analysis.
+Research project investigating cell segmentation and quantitative fluorescence image analysis.
 
 Public project documentation will be made available progressively. Source code, restricted datasets, and unpublished research materials remain private.
 
