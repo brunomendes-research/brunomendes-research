@@ -58,7 +58,7 @@ Computational approaches for blastocyst morphology analysis and embryo assessmen
 ### [BlastoSeg Core](https://github.com/brunomendes-research/blastoseg-core-docs)
 Deep learning framework for the segmentation of blastocyst morphological structures, with emphasis on reproducible training and evaluation pipelines.
 
-### Freezing Vision
+### [Freezing Vision](https://github.com/brunomendes-research/freezing-vision-docs)
 
 Computer vision-based approaches for automated detection and quantification of freezing behavior in experimental animal research.
 
